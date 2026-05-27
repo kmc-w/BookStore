@@ -1,0 +1,51 @@
+Assignment name: Bookstore
+
+Name: MingChun Kao
+UWNetID: mcwk
+
+
+Assignment Overview:
+    This assignment builds a bookstore shopping system with three classes:
+Item (manages product name, unit price, and bulk discount info; includes natural ordering and orderByPrice method),
+ItemOrder (an order line binding a product to a quantity),
+and Cart (adds & replaces orders, tracks membership, and computes the total price with members receive bulk pricing).
+and this assignment should also write unit tests, Javadoc, and debug the registration flow.
+
+Technical Impression:
+    I think making the three classes in this assignment is not very hard.
+I just follow the PDF and finish it, use the GUI to simulate data, and test the changes of bulk price and membership.
+There are three things I had not met before. First is the use of the ternary operator (? :) / Java shorthand if-else.
+Before, I finished the logic before return and put the decided value in the return, but this way is clearly faster.
+The second is the extra credit; I will talk about it in the extra credit part.
+The part that is very challenging for me is the calculateTotal method. It needs a lot of algorithm work.
+I must consider if the cart has membership, and also check if the quantity reaches the bulk amount.
+Also, in the add method I must make sure adding the same item replaces the old quantity. I spent a lot of time here.
+    About unit tests, at first I did not know what tests I needed or how to do them.
+After I learned assertion methods, I knew I should use existing data like quantity, name, or price to test.
+I think I have not fully mastered unit testing yet, but I will practice.
+I also think unit testing means testing boundary values and exception/error cases.
+It can make sure the program will not crash because of unexpected values when running.
+I didn't think of this before, because past projects were written with known results and expected errors.
+This time is also like that, but we will face harder programming in the future, so I think unit testing is necessary.
+    About debugging Login and Registration,
+I followed the class and found that if (!errorMsg.isEmpty()) { makes the case of no error message be treated as false,
+but actually when there is no error message it should be true.
+
+Unresolved problems in my submission:
+none
+
+Citations and Collaborations:
+https://docs.oracle.com/javase/8/docs/api/java/util/Comparator.html
+https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html
+https://www.w3schools.com/java/java_conditions_shorthand.asp
+
+Questions:
+none
+
+Extra Credit:
+    About the extra credit, I understand that the first way can use compareTo,
+because the natural ordering required by the prompt matches the compareTo ordering.
+For the second way, I must use my own ordering method. It can also include compareTo,
+but through a Comparator I can set only the ordering rules I want.
+    About unit tests, after practice with the three classes like Item, I think it is relatively simple.
+But I must create an ArrayList, and put in the options from the assignment description to sort and make sure my unit tests pass.
